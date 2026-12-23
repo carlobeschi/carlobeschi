@@ -18,7 +18,16 @@ I'm particularly interested in what happens when humans and AI agents work toget
 
 - [agents-wrapper](https://github.com/carlobeschi/agents-wrapper)
 - [agent-brainstorm](https://github.com/carlobeschi/agent-brainstorm)
-- [AI Tools](https://github.com/carlobeschi/ai-tools)
+
+### Building on other people's work
+
+I have a soft spot for projects that start with “I wonder what else I could do with this?”
+
+I used data from [Alexis Santos’s AI Dev Tools Field Guide](https://alexissantos.dev/ai-dev-tools/) to build [AI Tools](https://github.com/carlobeschi/ai-tools), where you can see how typical (or peculiar) your own setup is.
+
+And with a little help from Claude, I turned PierG’s Daily Brief into [a newspaper](https://github.com/carlobeschi/ai-newspaper). Well, two. A daily and a weekly.
+
+**If something here gives you an idea, take it and make it your own. I'd love to see where you take it.**
 
 ### Elsewhere
 
